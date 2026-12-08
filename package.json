@@ -16,7 +16,6 @@
     "bottleneck": "^2.19.5",
     "date-fns": "^2.29.3",
     "dotenv": "^16.0.3",
-    "fs": "^0.0.1-security",
     "webflow-api": "^0.8.1"
   }
 }
